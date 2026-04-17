@@ -1,0 +1,6 @@
+{
+    "dotnet.defaultSolution": "webapp.sln",
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "webapp/bin/Release/net10.0/publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/8c921310-4f80-4d3c-8b6c-58b642e4bd4a/resourceGroups/rg-az204-dev-eus/providers/Microsoft.Web/sites/web-dev-eus-001/slots/staging"
+}
